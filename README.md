@@ -16,6 +16,7 @@ For more details on plugin development and installation, see the [Plugin Guide](
 
 | Plugin | Description | Author | Type | Install |
 |--------|-------------|--------|------|---------|
+| [clarity](https://github.com/vecyang1/opencli-plugin-clarity) | Microsoft Clarity project settings, GA/GTM integration audit, and traffic across all projects | [@vecyang1](https://github.com/vecyang1) | JavaScript | `opencli plugin install github:vecyang1/opencli-plugin-clarity` |
 | [github-trending](https://github.com/ByteYue/opencli-plugin-github-trending) | GitHub Trending repositories | [@ByteYue](https://github.com/ByteYue) | YAML | `opencli plugin install github:ByteYue/opencli-plugin-github-trending` |
 | [hot-digest](https://github.com/ByteYue/opencli-plugin-hot-digest) | Multi-platform trending content aggregator | [@ByteYue](https://github.com/ByteYue) | TypeScript | `opencli plugin install github:ByteYue/opencli-plugin-hot-digest` |
 | [juejin](https://github.com/Astro-Han/opencli-plugin-juejin) | 稀土掘金 (Juejin) hot articles | [@Astro-Han](https://github.com/Astro-Han) | YAML | `opencli plugin install github:Astro-Han/opencli-plugin-juejin` |
